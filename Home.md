@@ -1,5 +1,9 @@
 Welcome to the ddd-food-delivery wiki!
 
+**Nivel 1 - Modelado**
+
+Proyecto basado en un enfoque DDD (Diseño orientado a Dominio) donde el dominio refleja los requisitos de la aplicación.
+
 **Nivel 2 - Comunicación**
 
 Para establecer notificaciones en tiempo real a las aplicaciones se puede establecer un sistema distribuido de mensajes mediante colas como RabbitMq o Apache Kafka, entre otras, que permite publicar eventos asíncronos de la posición de los vehículos y/o pedidos a los clientes suscritos. 
